@@ -1,0 +1,71 @@
+Hydroponics Website - Complete Dependency Requirements
+=====================================================
+
+The project is a static Vite + React + TypeScript frontend for an educational
+hydroponics website. It has no backend, database, authentication, or external API.
+
+REQUIRED RUNTIME
+----------------
+Node.js
+- Purpose: Runs Vite and the npm toolchain.
+- Recommended: 22 LTS or newer supported even-numbered LTS release.
+- Minimum indicated by Vite 7: Node.js 20.19+ or 22.12+.
+- Install: Use the official Node.js installer or a Windows version manager.
+
+npm
+- Purpose: Dependency installation and project scripts.
+- Recommended: npm 10 or newer.
+- Verify: npm --version
+
+REQUIRED PROJECT DEPENDENCIES
+-----------------------------
+react ^19.1.1
+- Purpose: Component-based UI and application state.
+
+react-dom ^19.1.1
+- Purpose: Browser rendering for React.
+
+react-router-dom ^6.30.1
+- Purpose: Client-side routes, navigation, and 404 handling.
+
+typescript ~5.8.3
+- Purpose: Static type checking and TypeScript application compilation.
+
+vite ^7.1.4
+- Purpose: Development server and production build tooling.
+
+@vitejs/plugin-react ^5.0.2
+- Purpose: React JSX support and fast refresh in Vite.
+
+@types/react ^19.1.10
+- Purpose: TypeScript definitions for React.
+
+@types/react-dom ^19.1.7
+- Purpose: TypeScript definitions for ReactDOM.
+
+OPTIONAL DEPENDENCIES
+---------------------
+No optional package is required for this implementation.
+
+The current website uses React state, native HTML controls, and CSS/SVG only.
+It does not require a UI framework, state-management package, chart package,
+database, authentication SDK, map library, image CDN, or API client.
+
+COPYABLE INSTALLATION AND RUN COMMANDS
+--------------------------------------
+Run these only in an environment where Node.js and npm are available:
+
+  cd D:\Project\Hydroponics
+  npm install
+  npm run dev
+
+Production build:
+
+  npm run build
+  npm run preview
+
+PACKAGE CONSISTENCY
+-------------------
+The package names and version ranges above match package.json.
+No dependencies were installed and no frontend commands were executed while
+these project files were created.

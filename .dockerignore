@@ -1,0 +1,42 @@
+# Dependencies
+node_modules
+
+# npm
+npm-debug.log*
+.npm
+
+# Git
+.git
+.gitignore
+
+# IDEs
+.idea
+.vscode
+
+# Environment
+.env
+.env.*
+
+# Build output
+dist
+
+# Local scripts
+pkg.bat
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+desktop.ini
+$RECYCLE.BIN
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+# Logs
+*.log
